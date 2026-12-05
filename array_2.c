@@ -1,3 +1,4 @@
+//array code
 #include <stdio.h>
 int main() {
     //AISHI DE
