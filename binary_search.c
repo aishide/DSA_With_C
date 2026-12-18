@@ -29,6 +29,7 @@ int main() {
     //Binary Search 
     //AISHI DE
 
+    // initialization of target 
     int target = 7;
 
     int arr[7] = {1, 3, 5, 6, 7, 8, 9};
